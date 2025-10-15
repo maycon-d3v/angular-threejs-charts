@@ -1,0 +1,123 @@
+<div class="hero-section">
+  <div class="hero-content">
+    <h1>Angular 3D Charts</h1>
+    <p class="subtitle">Professional, reusable 3D chart component for Angular applications</p>
+    <div class="tech-stack">
+      <span class="tech-badge">Angular 16</span>
+      <span class="tech-badge">Three.js</span>
+      <span class="tech-badge">TypeScript</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Live Demo</h2>
+    <p>Interactive 3D charts with support for Bar, Line, Pie, and Donut visualizations.</p>
+  </div>
+
+  <div style="margin-top: 20px;">
+    <app-chart-3d-threejs [chartData]="exampleChartData"></app-chart-3d-threejs>
+  </div>
+
+  <div class="card" style="margin-top: 30px;">
+    <h2>Quick Start</h2>
+    <div class="code-block">
+      <pre><code><span class="keyword">import</span> {{ '{' }} <span class="type">Chart3DConfig</span> {{ '}' }} <span class="keyword">from</span> <span class="string">'./chart-3d-threejs/chart-3d-threejs.component'</span>;
+
+<span class="property">chartData</span>: <span class="type">Chart3DConfig</span> = {{ '{' }}
+  <span class="property">title</span>: <span class="string">'Sales Performance'</span>,
+  <span class="property">type</span>: <span class="string">'bar'</span>,
+  <span class="property">mode</span>: <span class="string">'3d'</span>,
+  <span class="property">labels</span>: [<span class="string">'Q1'</span>, <span class="string">'Q2'</span>, <span class="string">'Q3'</span>, <span class="string">'Q4'</span>],
+  <span class="property">series</span>: [
+    {{ '{' }} <span class="property">name</span>: <span class="string">'Revenue'</span>, <span class="property">values</span>: [<span class="number">10</span>, <span class="number">15</span>, <span class="number">13</span>, <span class="number">17</span>] {{ '}' }},
+    {{ '{' }} <span class="property">name</span>: <span class="string">'Costs'</span>, <span class="property">values</span>: [<span class="number">8</span>, <span class="number">12</span>, <span class="number">15</span>, <span class="number">10</span>] {{ '}' }}
+  ]
+{{ '}' }};
+
+<span class="comment">// Template</span>
+<span class="tag">&lt;app-chart-3d-threejs</span> <span class="attr">[chartData]</span>=<span class="string">"chartData"</span><span class="tag">&gt;&lt;/app-chart-3d-threejs&gt;</span></code></pre>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top: 30px;">
+    <h2>Features</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <h3>4 Chart Types</h3>
+        <p>Bar, Line, Pie, and Donut charts</p>
+      </div>
+      <div class="feature-item">
+        <h3>2D/3D Modes</h3>
+        <p>Toggle between 2D and 3D visualization</p>
+      </div>
+      <div class="feature-item">
+        <h3>Interactive</h3>
+        <p>Rotate, pan, zoom, and hover tooltips</p>
+      </div>
+      <div class="feature-item">
+        <h3>Customizable</h3>
+        <p>Colors, dimensions, and styling options</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top: 30px;">
+    <h2>Configuration</h2>
+    <table class="config-table">
+      <thead>
+        <tr>
+          <th>Property</th>
+          <th>Type</th>
+          <th>Default</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>title</code></td>
+          <td>string</td>
+          <td>-</td>
+          <td>Chart title</td>
+        </tr>
+        <tr>
+          <td><code>labels</code></td>
+          <td>string[]</td>
+          <td>required</td>
+          <td>X-axis labels</td>
+        </tr>
+        <tr>
+          <td><code>series</code></td>
+          <td>ChartDataSeries[]</td>
+          <td>required</td>
+          <td>Data series array</td>
+        </tr>
+        <tr>
+          <td><code>type</code></td>
+          <td>'bar' | 'line' | 'pie' | 'donut'</td>
+          <td>'bar'</td>
+          <td>Chart type</td>
+        </tr>
+        <tr>
+          <td><code>mode</code></td>
+          <td>'2d' | '3d'</td>
+          <td>'3d'</td>
+          <td>Visualization mode</td>
+        </tr>
+        <tr>
+          <td><code>maxHeight</code></td>
+          <td>number</td>
+          <td>8</td>
+          <td>Maximum chart height</td>
+        </tr>
+        <tr>
+          <td><code>backgroundColor</code></td>
+          <td>string</td>
+          <td>'#ffffff'</td>
+          <td>Background color</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
